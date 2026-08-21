@@ -24,6 +24,7 @@ The duplicate `miassistant` executable has been retired. Update scripts to use `
 - Ctrl-C or the GUI Cancel button requests a graceful close after the current USB operation.
 - MAF's claimed resume field is intentionally unavailable: protocol review found that the same field is the verified data-wipe flag, so sending a block offset there could request an unintended wipe.
 - Arbitrary raw ADB commands are not part of the normal interface.
+- Windows uses the native `Sensitivity.exe` WinUI 3 interface and exposes the terminal tool as `sensitivity-cli.exe`. Linux and macOS use `sensitivity-gui`; all front ends use the same tested Rust recovery implementation.
 
 ## Automation changes
 

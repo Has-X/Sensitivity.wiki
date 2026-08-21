@@ -25,4 +25,4 @@ The safe default is to leave the user's ADB server running. If Windows reports t
 
 ## Build and release
 
-The Windows CI job is the authoritative XAML compilation check because the Windows App SDK XAML compiler is a Windows executable. Releases publish the WinUI app and Rust backend together, then produce both a portable ZIP and an x64 MSI. The MSI shortcut launches only `Sensitivity.exe`; the CLI remains available for automation and diagnostics.
+The Windows CI job is the authoritative XAML compilation check because the Windows App SDK XAML compiler is a Windows executable. Releases publish the WinUI app and Rust backend together, then produce a portable ZIP and an architecture-matched Inno Setup installer for x64 and ARM64. The Start menu shortcut launches only `Sensitivity.exe`; the CLI remains available for automation and diagnostics through `sensitivity-cli.exe`.

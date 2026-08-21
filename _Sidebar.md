@@ -3,6 +3,8 @@
 - [Home](Home)
 - [Installation](Installation)
 - [Recovery safety](Recovery-Safety)
+- [Release preflight](Pre-release-checklist)
+- [Localization](Localization)
 
 ### Development
 
