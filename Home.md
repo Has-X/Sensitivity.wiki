@@ -12,6 +12,8 @@ Sensitivity is direct-USB recovery tooling for Xiaomi devices. The project inclu
 - [MiAssistantFork consolidation ledger](MAF-Consolidation)
 - [Release preflight](Pre-release-checklist)
 - [Languages and translation safety](Localization)
+- [Windows design system](https://github.com/Has-X/Sensitivity/blob/b17ed5b/DESIGN.md)
+- [Engineering guide](https://github.com/Has-X/Sensitivity/blob/b17ed5b/AGENTS.md)
 
 For product feedback, email [feedback@chromatic.hu](mailto:feedback@chromatic.hu).
 
